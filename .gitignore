@@ -1,0 +1,8 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Jupyter Notebook autosave files (rare but possible)
+*.ipynb~
+
+# Optional: ignore all notebooks (ONLY if you do not want to commit .ipynb files)
+# *.ipynb
